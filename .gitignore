@@ -6,6 +6,8 @@
 agent/auth.json
 agent/autonomous/
 agent/sessions/
+agent/missions/
+agent/claude-bridge/
 agent/tmp/
 
 # Regenerated model catalog cache — large, noisy diff on every provider fetch

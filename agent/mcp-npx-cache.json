@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "entries": {
+    "[\"npx\",\"@browsermcp/mcp@latest\",\"\"]": {
+      "resolvedBin": "/home/lasilva/.npm/_npx/6ddf87659f2ad8a4/node_modules/@browsermcp/mcp/dist/index.js",
+      "resolvedAt": 1795786895938,
+      "packageVersion": "2.5.0",
+      "isJs": true
+    }
+  }
+}

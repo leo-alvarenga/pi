@@ -1,7 +1,7 @@
 {
   "theme": "kanagawa",
   "externalEditor": "nvim",
-  "lastChangelogVersion": "0.87.1",
+  "lastChangelogVersion": "1.0.4",
   "defaultProvider": "deepseek",
   "defaultModel": "deepseek-flash",
   "packages": [
@@ -19,13 +19,15 @@
     "npm:pi-hashline-edit-pro",
     "npm:context-mode",
     "npm:@leo-alvarenga/pi-notify",
-    "npm:pi-claude-bridge",
     "npm:@leo-alvarenga/pi-status-broadcaster",
-    "../../personal/pi-mono/packages/pi-zen-frame",
-    "npm:@leo-alvarenga/pi-mini-subagents",
     "npm:@leo-alvarenga/pi-todo-list",
     "npm:@llblab/pi-telegram",
-    "npm:@leo-alvarenga/pi-qol"
+    "npm:@leo-alvarenga/pi-qol",
+    "npm:@leo-alvarenga/pi-zen-frame",
+    "npm:pi-agent-browser-native",
+    "https://github.com/earendil-works/pi-claude-code",
+    "npm:pi-subagents",
+    "npm:pi-mcp-adapter"
   ],
   "editorPaddingX": 1,
   "terminal": {
@@ -40,5 +42,8 @@
   "treeFilterMode": "all",
   "images": {
     "autoResize": false
-  }
+  },
+  "extensions": [
+    "-builtin:mcp"
+  ]
 }
